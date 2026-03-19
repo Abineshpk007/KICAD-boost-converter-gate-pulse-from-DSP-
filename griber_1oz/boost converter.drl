@@ -1,0 +1,114 @@
+M48
+; DRILL file {KiCad 9.0.3} date 2026-01-09T13:49:06+0530
+; FORMAT={-:-/ absolute / metric / decimal}
+; #@! TF.CreationDate,2026-01-09T13:49:06+05:30
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,9.0.3
+; #@! TF.FileFunction,MixedPlating,1,2
+FMAT,2
+METRIC
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T1C0.600
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T2C0.650
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T3C0.800
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T4C1.000
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T5C1.100
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T6C1.200
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T7C1.300
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T8C1.500
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T9C1.600
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T10C1.905
+; #@! TA.AperFunction,Plated,PTH,ComponentDrill
+T11C5.500
+; #@! TA.AperFunction,NonPlated,NPTH,ComponentDrill
+T12C6.000
+%
+G90
+G05
+T1
+X167.375Y-108.275
+X167.375Y-113.275
+X175.625Y-108.275
+X175.625Y-113.275
+X183.25Y-126.5
+X184.75Y-126.5
+T2
+X201.5Y-103.0
+X227.1Y-129.6
+X227.1Y-134.1
+T3
+X169.5Y-127.5
+X174.5Y-127.5
+X182.1Y-85.44
+X182.1Y-95.6
+X196.46Y-109.49
+X196.46Y-117.11
+X198.5Y-44.15
+X198.5Y-46.65
+X199.0Y-109.49
+X199.0Y-117.11
+X201.54Y-109.49
+X201.54Y-117.11
+X204.08Y-109.49
+X204.08Y-117.11
+X206.52Y-134.1
+X216.68Y-134.1
+X225.45Y-21.6
+X227.95Y-21.6
+T4
+X189.7Y-80.7
+X193.5Y-80.7
+T5
+X176.92Y-143.0
+X179.46Y-143.0
+X182.0Y-143.0
+X189.92Y-35.0
+X192.46Y-35.0
+X195.0Y-35.0
+T6
+X198.6Y-51.8
+X198.6Y-64.5
+X205.85Y-28.6
+X218.55Y-28.6
+T7
+X65.727Y-128.855
+X65.727Y-133.935
+T8
+X215.0Y-64.75
+X215.0Y-75.65
+T9
+X203.9Y-55.78
+X203.9Y-71.02
+X205.98Y-22.5
+X221.22Y-22.5
+T10
+X94.8Y-108.7
+X94.8Y-150.7
+X97.2Y-35.1
+X122.3Y-108.7
+X147.8Y-108.7
+X147.8Y-150.7
+X163.2Y-35.1
+T11
+X76.0Y-53.0
+X76.0Y-91.0
+X212.1Y-46.7
+X217.0Y-101.0
+T12
+X69.0Y-153.5
+X69.5Y-27.5
+X89.6Y-130.5
+X91.4Y-69.8
+X152.8Y-130.3
+X169.4Y-69.5
+X227.0Y-153.5
+X230.2Y-32.0
+M30
